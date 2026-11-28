@@ -1,0 +1,186 @@
+[
+ {
+  "check": "login: empty form shows message",
+  "passed": true
+ },
+ {
+  "check": "login: wrong password shows readable error",
+  "passed": true
+ },
+ {
+  "check": "register: validation messages shown",
+  "passed": true
+ },
+ {
+  "check": "register: mismatched passwords rejected",
+  "passed": true
+ },
+ {
+  "check": "register: success screen shows generated ID",
+  "passed": true
+ },
+ {
+  "check": "patient: dashboard shows same ID",
+  "passed": true
+ },
+ {
+  "check": "patient: empty state shown",
+  "passed": true
+ },
+ {
+  "check": "record: description required message",
+  "passed": true
+ },
+ {
+  "check": "record: severity required message",
+  "passed": true
+ },
+ {
+  "check": "record: severity '0' rejected",
+  "passed": true
+ },
+ {
+  "check": "record: severity '11' rejected",
+  "passed": true
+ },
+ {
+  "check": "record: severity '5.5' rejected",
+  "passed": true
+ },
+ {
+  "check": "record: severity 'abc' rejected",
+  "passed": true
+ },
+ {
+  "check": "record: confirmation shown",
+  "passed": true
+ },
+ {
+  "check": "history: 4 entries (double-click made one)",
+  "passed": true
+ },
+ {
+  "check": "history: newest first",
+  "passed": true
+ },
+ {
+  "check": "dashboard: chart renders 4 points from DB",
+  "passed": true
+ },
+ {
+  "check": "dashboard: total entries stat = 4",
+  "passed": true
+ },
+ {
+  "check": "insights: ML assessment displayed with disclaimer",
+  "passed": true
+ },
+ {
+  "check": "profile: update works",
+  "passed": true
+ },
+ {
+  "check": "access: patient blocked from /doctor",
+  "passed": true
+ },
+ {
+  "check": "access: patient blocked from /admin",
+  "passed": true
+ },
+ {
+  "check": "access: signed-out user redirected to login",
+  "passed": true
+ },
+ {
+  "check": "doctor: dashboard patient count matches API/DB",
+  "passed": true
+ },
+ {
+  "check": "doctor: search by name finds new patient",
+  "passed": true
+ },
+ {
+  "check": "doctor: search by patient ID works",
+  "passed": true
+ },
+ {
+  "check": "doctor: empty search state",
+  "passed": true
+ },
+ {
+  "check": "doctor: patient page shows ID",
+  "passed": true
+ },
+ {
+  "check": "doctor: history lists 4 entries newest first",
+  "passed": true
+ },
+ {
+  "check": "doctor: timeline chart has 4 points",
+  "passed": true
+ },
+ {
+  "check": "doctor: repeated symptom 'Headache' pattern shown",
+  "passed": true
+ },
+ {
+  "check": "doctor: ML assessment with limitations shown",
+  "passed": true
+ },
+ {
+  "check": "doctor: rule-based safety flag displayed for demo patient",
+  "passed": true
+ },
+ {
+  "check": "access: doctor blocked from /admin",
+  "passed": true
+ },
+ {
+  "check": "admin: patient accounts listed",
+  "passed": true
+ },
+ {
+  "check": "admin: no password or hash shown",
+  "passed": true
+ },
+ {
+  "check": "admin: new doctor appears in list",
+  "passed": true
+ },
+ {
+  "check": "admin: deactivate works",
+  "passed": true
+ },
+ {
+  "check": "admin: cannot deactivate self (button disabled)",
+  "passed": true
+ },
+ {
+  "check": "admin: audit log shows registration, symptom, doctor view and admin actions",
+  "passed": true
+ },
+ {
+  "check": "admin: audit filter works",
+  "passed": true
+ },
+ {
+  "check": "admin: deactivated account cannot sign in",
+  "passed": true
+ },
+ {
+  "check": "responsive: no horizontal page overflow on mobile (patient)",
+  "passed": true
+ },
+ {
+  "check": "responsive: no horizontal page overflow on mobile (doctor)",
+  "passed": true
+ },
+ {
+  "check": "no unexpected failed API calls",
+  "passed": true
+ },
+ {
+  "check": "no console errors (other than deliberate 4xx test requests)",
+  "passed": true
+ }
+]

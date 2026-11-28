@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+
+# Local database and generated secrets (never commit these)
+database/*.db
+database/*.db-shm
+database/*.db-wal
+database/.secret_key
+
+# Local environment files
+.env

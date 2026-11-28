@@ -1,0 +1,14 @@
+{
+  "model_version": "healthtrack-rf-280-v2",
+  "algorithm": "RandomForestClassifier(n_estimators=280, max_features='sqrt', min_samples_leaf=1, random_state=42, n_jobs=-1, class_weight='balanced_subsample')",
+  "framework": "scikit-learn 1.9.1",
+  "trained_at_utc": "2026-11-28T07:34:18+00:00",
+  "training_rows": 4920,
+  "test_rows": 42,
+  "features": 132,
+  "conditions": 41,
+  "bundled_test_accuracy": 0.9761904761904762,
+  "source": "Training.csv / Testing.csv from the public Kaggle dataset 'Disease Prediction Using Machine Learning' (kaushil268) - see ml/data/DATASET.md",
+  "artifact": "ml/model_artifacts/random_forest.joblib",
+  "disclaimer": "Educational decision support, not a diagnosis. Not clinically validated."
+}
