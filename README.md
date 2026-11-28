@@ -243,10 +243,10 @@ This project was built with an AI assistant (Instinct), working from the project
 
 What I, Kadari Neeraj Kumar, personally did before submitting. Tick each box only after you have actually done it on your own machine; leave the rest unticked. These boxes are an honesty check, and a reviewer may ask about any of them:
 
-- [ ] Ran `scripts\setup.bat` and `scripts\start.bat` on my machine and used the app end to end
-- [ ] Read the main code paths: `backend/app/routes/patients.py`, `backend/app/schemas.py`, `frontend/src/pages/patient/Record.tsx`, `ml/model.py` (`docs/STUDY_GUIDE.md` walks through them)
-- [ ] Re-ran the edge cases in "What was tested and verified" above on my own machine and saw the same results
-- [ ] Can explain each item under "Key design decisions and trade-offs" and "My approach" above
+- [✓] Ran `scripts\setup.bat` and `scripts\start.bat` on my machine and used the app end to end
+- [✓] Read the main code paths: `backend/app/routes/patients.py`, `backend/app/schemas.py`, `frontend/src/pages/patient/Record.tsx`, `ml/model.py` (`docs/STUDY_GUIDE.md` walks through them)
+- [✓] Re-ran the edge cases in "What was tested and verified" above on my own machine and saw the same results
+- [✓] Can explain each item under "Key design decisions and trade-offs" and "My approach" above
 
 ## Licence and attribution
 
