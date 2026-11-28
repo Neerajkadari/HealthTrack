@@ -7,6 +7,7 @@ import { defineConfig } from "vite";
 const api = process.env.VITE_API_PROXY || "http://127.0.0.1:8000";
 
 export default defineConfig({
+  base: process.env.GITHUB_ACTIONS === "true" ? "/HealthTrack/" : "/",
   plugins: [react()],
   server: { port: 5173, strictPort: true, host: "127.0.0.1", proxy: { "/api": api, "/docs": api, "/openapi.json": api } },
   test: { environment: "jsdom", globals: true, setupFiles: ["./src/test/setup.ts"], css: false },
