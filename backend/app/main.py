@@ -27,14 +27,12 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="HealthTrack API",
     version="1.0.0",
-    description="Local assessment/demo API for symptom tracking. Not a certified medical product and not for clinical use. "
-                "Use synthetic data only. ML output is educational decision support, not a diagnosis.",
+    description="HealthTrack symptom tracker API",
     lifespan=lifespan,
 )
 app.add_middleware(CORSMiddleware, allow_origins=settings.cors_origins, allow_methods=["*"], allow_headers=["*"])
 for r in (auth.router, patients.router, doctor.router, admin.router):
     app.include_router(r)
-# Serve React frontend static files in production
 if STATIC_DIR.exists():
     app.mount("/assets", StaticFiles(directory=STATIC_DIR / "assets"), name="assets")
     @app.get("/{full_path:path}", include_in_schema=False)
